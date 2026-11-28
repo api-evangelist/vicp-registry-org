@@ -1,4 +1,4 @@
-# vicp-registry-org
+# VICP Registry
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,156 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vicp-registry-org is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vicp-registry.org/
+VICP Registry is an independent public index of 13,493 vaccine injury compensation cases filed under the National Childhood Vaccine Injury Act in the U.S. Court of Federal Claims. It provides searchable data by vaccine, condition, and outcome, and aims to increase transparency and public awareness of vaccine injury compensation.
+
+**Areas:** Company · Data · Health · Public-Records · Transparency · Vaccine
+
+## VICP Registry on APIs.io
+
+Everything profiled for VICP Registry is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vicp-registry-org/](https://apis.io/providers/vicp-registry-org/)** — or go straight to one of the APIs or properties below.
+
+### APIs (47)
+
+- [VICP Registry A7f3c2e9b14d8650f9c3a2e1b7d40859.txt API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-a7f3c2e9b14d8650f9c3a2e1b7d40859-txt-api/) — The A7f3c2e9b14d8650f9c3a2e1b7d40859.txt API from VICP Registry — 1 operation(s) for a7f3c2e9b14d8650f9c3a2e1b7d40859.txt.
+- [VICP Registry About API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-about-api/) — The About API from VICP Registry — 1 operation(s) for about.
+- [VICP Registry Admin API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-admin-api/) — The Admin API from VICP Registry — 1 operation(s) for admin.
+- [VICP Registry Ads.txt API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-ads-txt-api/) — The Ads.txt API from VICP Registry — 1 operation(s) for ads.txt.
+- [VICP Registry Answers API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-answers-api/) — The Answers API from VICP Registry — 12 operation(s) for answers.
+- [VICP Registry Attorney API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-attorney-api/) — The Attorney API from VICP Registry — 2 operation(s) for attorney.
+- [VICP Registry Attorney Correction API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-attorney-correction-api/) — The Attorney Correction API from VICP Registry — 1 operation(s) for attorney correction.
+- [VICP Registry Beacon API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-beacon-api/) — The Beacon API from VICP Registry — 1 operation(s) for beacon.
+- [VICP Registry Case API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-case-api/) — The Case API from VICP Registry — 3 operation(s) for case.
+- [VICP Registry Cases API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-cases-api/) — The Cases API from VICP Registry — 3 operation(s) for cases.
+- [VICP Registry Cognitive Developmental API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-cognitive-developmental-api/) — The Cognitive Developmental API from VICP Registry — 1 operation(s) for cognitive developmental.
+- [VICP Registry Compensated API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-compensated-api/) — The Compensated API from VICP Registry — 1 operation(s) for compensated.
+- [VICP Registry Condition API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-condition-api/) — The Condition API from VICP Registry — 1 operation(s) for condition.
+- [VICP Registry Deaths API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-deaths-api/) — The Deaths API from VICP Registry — 1 operation(s) for deaths.
+- [VICP Registry Export.csv API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-export-csv-api/) — The Export.csv API from VICP Registry — 1 operation(s) for export.csv.
+- [VICP Registry Favicon.ico API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-favicon-ico-api/) — The Favicon.ico API from VICP Registry — 1 operation(s) for favicon.ico.
+- [VICP Registry Filters API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-filters-api/) — The Filters API from VICP Registry — 1 operation(s) for filters.
+- [VICP Registry Find A Vaccine Attorney API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-find-a-vaccine-attorney-api/) — The Find A Vaccine Attorney API from VICP Registry — 1 operation(s) for find a vaccine attorney.
+- [VICP Registry Find A Vaccine Injury Lawyer API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-find-a-vaccine-injury-lawyer-api/) — The Find A Vaccine Injury Lawyer API from VICP Registry — 1 operation(s) for find a vaccine injury lawyer.
+- [VICP Registry Find A Vaccine Lawyer API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-find-a-vaccine-lawyer-api/) — The Find A Vaccine Lawyer API from VICP Registry — 1 operation(s) for find a vaccine lawyer.
+- [VICP Registry Find A Vicp Lawyer API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-find-a-vicp-lawyer-api/) — The Find A Vicp Lawyer API from VICP Registry — 1 operation(s) for find a vicp lawyer.
+- [VICP Registry Firm API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-firm-api/) — The Firm API from VICP Registry — 2 operation(s) for firm.
+- [VICP Registry Llms.txt API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-llms-txt-api/) — The Llms.txt API from VICP Registry — 1 operation(s) for llms.txt.
+- [VICP Registry Master API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-master-api/) — The Master API from VICP Registry — 2 operation(s) for master.
+- [VICP Registry Mcp Setup API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-mcp-setup-api/) — The Mcp Setup API from VICP Registry — 1 operation(s) for mcp setup.
+- [VICP Registry Methodology API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-methodology-api/) — The Methodology API from VICP Registry — 1 operation(s) for methodology.
+- [VICP Registry Og Image.png API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-og-image-png-api/) — The Og Image.png API from VICP Registry — 1 operation(s) for og image.png.
+- [VICP Registry Outcome API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-outcome-api/) — The Outcome API from VICP Registry — 1 operation(s) for outcome.
+- [VICP Registry Page API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-page-api/) — The Page API from VICP Registry — 1 operation(s) for page.
+- [VICP Registry PDF API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-pdf-api/) — The Pdf API from VICP Registry — 1 operation(s) for pdf.
+- [VICP Registry Preview API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-preview-api/) — The Preview API from VICP Registry — 1 operation(s) for preview.
+- [VICP Registry Private API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-private-api/) — The Private API from VICP Registry — 5 operation(s) for private.
+- [VICP Registry Robots.txt API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-robots-txt-api/) — The Robots.txt API from VICP Registry — 1 operation(s) for robots.txt.
+- [VICP Registry Sitemap Pages.xml API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-sitemap-pages-xml-api/) — The Sitemap Pages.xml API from VICP Registry — 1 operation(s) for sitemap pages.xml.
+- [VICP Registry Sitemap Pdfs.xml API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-sitemap-pdfs-xml-api/) — The Sitemap Pdfs.xml API from VICP Registry — 1 operation(s) for sitemap pdfs.xml.
+- [VICP Registry Sitemap.xml API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-sitemap-xml-api/) — The Sitemap.xml API from VICP Registry — 1 operation(s) for sitemap.xml.
+- [VICP Registry Stats API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-stats-api/) — The Stats API from VICP Registry — 18 operation(s) for stats.
+- [VICP Registry Survey API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-survey-api/) — The Survey API from VICP Registry — 5 operation(s) for survey.
+- [VICP Registry Vaccine API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vaccine-api/) — The Vaccine API from VICP Registry — 1 operation(s) for vaccine.
+- [VICP Registry Vaccine Court Attorney API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vaccine-court-attorney-api/) — The Vaccine Court Attorney API from VICP Registry — 1 operation(s) for vaccine court attorney.
+- [VICP Registry Vaccine Court Lawyer API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vaccine-court-lawyer-api/) — The Vaccine Court Lawyer API from VICP Registry — 1 operation(s) for vaccine court lawyer.
+- [VICP Registry Vaccine Injury Attorney API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vaccine-injury-attorney-api/) — The Vaccine Injury Attorney API from VICP Registry — 1 operation(s) for vaccine injury attorney.
+- [VICP Registry Vaccine Injury Cases API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vaccine-injury-cases-api/) — The Vaccine Injury Cases API from VICP Registry — 1 operation(s) for vaccine injury cases.
+- [VICP Registry Vaccine Injury Lawyer API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vaccine-injury-lawyer-api/) — The Vaccine Injury Lawyer API from VICP Registry — 1 operation(s) for vaccine injury lawyer.
+- [VICP Registry Vicp Attorney API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vicp-attorney-api/) — The Vicp Attorney API from VICP Registry — 1 operation(s) for vicp attorney.
+- [VICP Registry Vicp Lawyer API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-vicp-lawyer-api/) — The Vicp Lawyer API from VICP Registry — 1 operation(s) for vicp lawyer.
+- [VICP Registry .well Known API](https://apis.io/apis/vicp-registry-org/vicp-registry-org-well-known-api/) — The .well Known API from VICP Registry — 5 operation(s) for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VICP Registry Agentic Access](https://apis.io/agentic-access/vicp-registry-org/vicp-registry-org-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Body_attorney_correction_submit_attorney_correction_post](https://apis.io/schemas/vicp-registry-org/vicp-registry-org-body-attorney-correction-submit-attorney-correction-post/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vicp Registry Org Context](https://apis.io/jsonld/vicp-registry-org/vicp-registry-org-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VICP Registry API Rules](https://apis.io/rules/vicp-registry-org/vicp-registry-org-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VICP Registry Domain Security](https://apis.io/security/vicp-registry-org/vicp-registry-org-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vicp-registry.org/)
+
+## API Evangelist rating
+
+**Kin Score 25.8** — emerging · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 44.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 31.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 8.6** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vicp-registry-org/](https://apis.io/providers/vicp-registry-org/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VICP Registry: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vicp-registry-org/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
